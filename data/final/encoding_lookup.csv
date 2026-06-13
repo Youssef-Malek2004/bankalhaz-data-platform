@@ -1,0 +1,47 @@
+Column Name,Original Value,Encoded Value
+transaction_type,BUY,0
+transaction_type,SELL,1
+customer_account_type,Retail,0
+customer_account_type,Institutional,1
+is_holiday,False,0
+is_holiday,True,1
+is_weekend,False,0
+is_weekend,True,1
+day_name,Monday,day_name_Monday
+day_name,Tuesday,day_name_Tuesday
+day_name,Wednesday,day_name_Wednesday
+day_name,Thursday,day_name_Thursday
+day_name,Friday,day_name_Friday
+stock_sector,Consumer,stock_sector_Consumer
+stock_sector,Finance,stock_sector_Finance
+stock_sector,Energy,stock_sector_Energy
+stock_sector,Technology,stock_sector_Technology
+stock_sector,Healthcare,stock_sector_Healthcare
+stock_industry,Retail,stock_industry_Retail
+stock_industry,Asset Management,stock_industry_Asset Management
+stock_industry,Oil & Gas,stock_industry_Oil & Gas
+stock_industry,Hardware,stock_industry_Hardware
+stock_industry,Utilities,stock_industry_Utilities
+stock_industry,Software,stock_industry_Software
+stock_industry,Renewables,stock_industry_Renewables
+stock_industry,Pharmaceuticals,stock_industry_Pharmaceuticals
+stock_ticker,STK002,stock_ticker_STK002
+stock_ticker,STK004,stock_ticker_STK004
+stock_ticker,STK006,stock_ticker_STK006
+stock_ticker,STK008,stock_ticker_STK008
+stock_ticker,STK009,stock_ticker_STK009
+stock_ticker,STK010,stock_ticker_STK010
+stock_ticker,STK012,stock_ticker_STK012
+stock_ticker,STK013,stock_ticker_STK013
+stock_ticker,STK018,stock_ticker_STK018
+stock_ticker,STK020,stock_ticker_STK020
+stock_ticker,STK007,stock_ticker_STK007
+stock_ticker,STK011,stock_ticker_STK011
+stock_ticker,STK016,stock_ticker_STK016
+stock_ticker,STK019,stock_ticker_STK019
+stock_ticker,STK003,stock_ticker_STK003
+stock_ticker,STK017,stock_ticker_STK017
+stock_ticker,STK005,stock_ticker_STK005
+stock_ticker,STK014,stock_ticker_STK014
+stock_ticker,STK015,stock_ticker_STK015
+stock_ticker,STK001,stock_ticker_STK001
