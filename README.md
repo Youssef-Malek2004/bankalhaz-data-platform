@@ -1,5 +1,18 @@
 # Stock Portfolio Analytics — Data Platform
 
+<!-- BADGES -->
+<p align="left">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
+  <img src="https://img.shields.io/badge/Apache%20Airflow-017CEE?style=flat-square&logo=apacheairflow&logoColor=white" alt="Apache Airflow"/>
+  <img src="https://img.shields.io/badge/Apache%20Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white" alt="Apache Kafka"/>
+  <img src="https://img.shields.io/badge/Apache%20Spark-E25A1C?style=flat-square&logo=apachespark&logoColor=white" alt="Apache Spark"/>
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit"/>
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" alt="LangChain"/>
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker"/>
+</p>
+
+
 An end-to-end **data-engineering platform** for stock-trading portfolio analytics: a five-stage **Airflow**-orchestrated pipeline that cleans and integrates raw trade data into a **PostgreSQL** warehouse, streams transactions through **Kafka**, runs distributed analytics on **Spark**, and surfaces everything through a **Streamlit** dashboard with a natural-language **LLM SQL agent** — all containerized with Docker Compose.
 
 > **Authorship.** A 2-person university data-engineering project. This is a cleaned standalone showcase; I co-built it with a teammate and focused on the **Airflow orchestration (the DAG)**, the **Docker Compose platform**, the **Kafka streaming** path, and the **ETL scripts**. Student-specific identifiers have been removed.
